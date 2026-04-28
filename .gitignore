@@ -1,0 +1,46 @@
+
+# 模型权重文件
+model/
+quantization/minimind_int8/
+quantization/minimind_int4/
+
+# 训练输出
+training/sft_output/
+training/dpo_output/
+
+# 日志文件
+logs/
+*.log
+
+# Python缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 虚拟环境
+venv/
+env/
+.venv/
+.env/
+
+# IDE配置
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# Chroma向量数据库
+chroma/
+*.chroma
+
+# 数据文件（可选，根据需求决定是否忽略）
+# data/
+
+# Hugging Face缓存
+.cache/
+huggingface/
